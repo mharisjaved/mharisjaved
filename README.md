@@ -25,8 +25,9 @@ Eight projects built on one rule: the model proposes, deterministic code decides
 - About 3,000 tests across six of the projects.
 
 **[OAuth 2.0 / OpenID Connect server](https://github.com/mharisjaved/oauth-oidc-reference-server)** · Python, FastAPI, Authlete
-A database-less authorization server: protocol handling in FastAPI, token state in Authlete.
-- Authorization code flow, token, introspection (RFC 7662), revocation (RFC 7009),
+A database-less authorization server: FastAPI endpoints that delegate protocol decisions,
+tokens and keys to the Authlete API.
+- Endpoints for authorization code, token, introspection (RFC 7662), revocation (RFC 7009),
   pushed authorization requests (RFC 9126), dynamic client registration (RFC 7591),
   grant management, discovery and JWKS.
 - OpenID Federation and OID4VCI credential-issuer endpoints.
